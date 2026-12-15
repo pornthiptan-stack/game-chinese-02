@@ -1,0 +1,6 @@
+{
+  "name": "พี่แพนด้าสอนคำศัพท์จีน (熊猫哥哥)",
+  "description": "เกมทายคำศัพท์จีนเติมลงในช่องว่างระดับประถมศึกษา (YCT 1-2 / HSK 1) กับพี่แพนด้า",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
